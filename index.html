@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Best Practices -->
+  <title>Product Sam: AI-Driven Product Coach Collectible Action Figure</title>
+  <meta name="description" content="Discover the ultimate collectible for product managers: Product Sam, the AI-Driven Product Coach action figure. Complete with a miniature laptop, Primo coffee mug, post-it notes, and the Vision dashboard.">
+  <meta name="keywords" content="action figure, product coach, product management, tech collectible, AI coach, Product Sam">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Product Sam: AI-Driven Product Coach Action Figure">
+  <meta property="og:description" content="The perfect desk companion for product leaders. Explore the action figure and its premium blister-packed accessories.">
+  <meta property="og:image" content="product_sam_action_figure.png">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Background Decorative Orbs -->
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+
+  <header id="main-header">
+    <div class="header-container">
+      <div class="badge">Limited Edition Collectible</div>
+      <h1 id="main-title">Product Sam</h1>
+      <p id="main-subtitle" class="subtitle">AI-Driven Product Coach</p>
+    </div>
+  </header>
+
+  <main id="showcase-content">
+    <div class="showcase-container">
+      
+      <!-- Left Column: The Figure Visual (Blister Box) -->
+      <section class="visual-pane" id="visual-section" aria-labelledby="visual-heading">
+        <h2 id="visual-heading" class="sr-only">Product Sam Blister Pack Packaging</h2>
+        <div class="packaging-card">
+          <div class="glass-glare"></div>
+          <img src="product_sam_action_figure.png" alt="Product Sam action figure in light blue packaging with 4 separate blister-packed accessories on the right" class="product-image" id="product-sam-image">
+        </div>
+      </section>
+
+      <!-- Right Column: Interactive Details & Specs -->
+      <section class="details-pane" id="details-section" aria-labelledby="details-heading">
+        <h2 id="details-heading" class="pane-title">Collectible Box Specs</h2>
+        <p class="intro-text">Meet your new autonomous desk companion. Click on the equipment items below to unpack their capabilities and see what makes Sam the ultimate coach.</p>
+
+        <!-- Equipment Blister Selection -->
+        <div class="blister-spec-grid" id="blister-grid" role="tablist" aria-label="Equipment Details">
+          
+          <button class="blister-item active" id="btn-figure" role="tab" aria-selected="true" aria-controls="panel-figure" tabindex="0">
+            <span class="blister-icon">🧑‍💼</span>
+            <span class="blister-name">Action Figure Sam</span>
+          </button>
+          
+          <button class="blister-item" id="btn-laptop" role="tab" aria-selected="false" aria-controls="panel-laptop" tabindex="-1">
+            <span class="blister-icon">💻</span>
+            <span class="blister-name">Mini Laptop</span>
+          </button>
+          
+          <button class="blister-item" id="btn-mug" role="tab" aria-selected="false" aria-controls="panel-mug" tabindex="-1">
+            <span class="blister-icon">☕</span>
+            <span class="blister-name">'Primo' Coffee Mug</span>
+          </button>
+          
+          <button class="blister-item" id="btn-notes" role="tab" aria-selected="false" aria-controls="panel-notes" tabindex="-1">
+            <span class="blister-icon">📝</span>
+            <span class="blister-name">Post-It Notes Pack</span>
+          </button>
+          
+          <button class="blister-item" id="btn-dashboard" role="tab" aria-selected="false" aria-controls="panel-dashboard" tabindex="-1">
+            <span class="blister-icon">📊</span>
+            <span class="blister-name">'Vision' Dashboard</span>
+          </button>
+        </div>
+
+        <!-- Spec Panel Display (Dynamic content swapped via JS) -->
+        <div class="spec-display-card" id="spec-display-area">
+          
+          <!-- Default Panel: Figure -->
+          <div class="spec-panel active" id="panel-figure" role="tabpanel" aria-labelledby="btn-figure">
+            <h3 class="spec-title">Product Sam Action Figure</h3>
+            <p class="spec-type">Primary Figure • 7-inch Articulated Vinyl</p>
+            <div class="spec-divider"></div>
+            <p class="spec-description">
+              Expertly modeled with a sharp dark blazer, custom casual t-shirt, and ready-for-action posture. Sam comes with 15+ points of articulation to simulate intense backlog prioritization meetings, stakeholder negotiations, or simple face-palming during production deployment hiccups.
+            </p>
+            <ul class="spec-features">
+              <li><strong>Scale:</strong> 1:10 scale premium desk companion</li>
+              <li><strong>Materials:</strong> Environmentally friendly PVC/ABS plastic</li>
+              <li><strong>Special Skill:</strong> Radiates a passive +10 clarity aura to anyone within 3 feet</li>
+            </ul>
+          </div>
+
+          <!-- Laptop Panel -->
+          <div class="spec-panel" id="panel-laptop" role="tabpanel" aria-labelledby="btn-laptop" hidden>
+            <h3 class="spec-title">The Miniature Laptop</h3>
+            <p class="spec-type">Accessory 1 • 1:10 Scale Model</p>
+            <div class="spec-divider"></div>
+            <p class="spec-description">
+              Sam's central computing interface. Features a tiny screen showing simulated code repositories and Slack messages. Built from glossy grey polymers to replicate high-end premium aluminum casing.
+            </p>
+            <ul class="spec-features">
+              <li><strong>Usage:</strong> Handling high-priority P0 fire drills</li>
+              <li><strong>Detailing:</strong> Texturized chiclet keyboard layout</li>
+              <li><strong>Coaching Quote:</strong> "If it isn't in the backlog, it doesn't exist."</li>
+            </ul>
+          </div>
+
+          <!-- Coffee Mug Panel -->
+          <div class="spec-panel" id="panel-mug" role="tabpanel" aria-labelledby="btn-mug" hidden>
+            <h3 class="spec-title">'Primo' Coffee Mug</h3>
+            <p class="spec-type">Accessory 2 • Custom Typography Mug</p>
+            <div class="spec-divider"></div>
+            <p class="spec-description">
+              A tiny white coffee mug featuring the word "Primo" in bold dark typography on the side. Crucial for keeping Sam's synthetic adrenaline running through long, grueling product roadmap alignments and standups.
+            </p>
+            <ul class="spec-features">
+              <li><strong>Fuel Type:</strong> Coffee, Espresso, or Stakeholder Tears</li>
+              <li><strong>Detailing:</strong> Realistic glossy finish with a hollow liquid reservoir</li>
+              <li><strong>Coaching Quote:</strong> "First, we caffeinate. Then, we prioritize."</li>
+            </ul>
+          </div>
+
+          <!-- Post-It Notes Panel -->
+          <div class="spec-panel" id="panel-notes" role="tabpanel" aria-labelledby="btn-notes" hidden>
+            <h3 class="spec-title">Pack of Post-It Notes</h3>
+            <p class="spec-type">Accessory 3 • Sticky Note Block with Pen</p>
+            <div class="spec-divider"></div>
+            <p class="spec-description">
+              A bright yellow pack of post-it notes with a micro-stylus pen. Perfect for running offline design sprints, affinity mapping, and plastering physical surfaces with thoughts that could have been emails.
+            </p>
+            <ul class="spec-features">
+              <li><strong>Capacity:</strong> Infinite user journey mappings</li>
+              <li><strong>Detailing:</strong> Textured matte finish mimicking actual paper fibers</li>
+              <li><strong>Coaching Quote:</strong> "Let's move this to a sticky note and park it."</li>
+            </ul>
+          </div>
+
+          <!-- Vision Dashboard Panel -->
+          <div class="spec-panel" id="panel-dashboard" role="tabpanel" aria-labelledby="btn-dashboard" hidden>
+            <h3 class="spec-title">'Vision' Data Dashboard</h3>
+            <p class="spec-type">Accessory 4 • Acrylic Graph Plaque</p>
+            <div class="spec-divider"></div>
+            <p class="spec-description">
+              A transparent acrylic plaque displaying a stunning line graph trending upward and right. The word "Vision" is boldly etched across the top, showing real-time feedback loops and growth metrics.
+            </p>
+            <ul class="spec-features">
+              <li><strong>Metric Type:</strong> North Star Metric Tracker</li>
+              <li><strong>Detailing:</strong> Multi-colored screen-printed laser-etched lines</li>
+              <li><strong>Coaching Quote:</strong> "Metrics tell us what happened; vision tells us what's next."</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- CTA and Collection Stats -->
+        <div class="specs-footer">
+          <div class="meta-item">
+            <span class="meta-label">Backing Card</span>
+            <span class="meta-value text-blue">Light Blue Matte Cardboard</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Condition</span>
+            <span class="meta-value">Mint in Blister (MIB)</span>
+          </div>
+        </div>
+
+      </section>
+
+    </div>
+  </main>
+
+  <footer id="main-footer">
+    <div class="footer-container">
+      <p>&copy; 2026 BrandonDucar/dream-net. Created using state-of-the-art AI design paradigms.</p>
+      <div class="footer-links">
+        <a href="README.md" class="footer-link">Documentation</a>
+        <a href="https://github.com/BrandonDucar/action-figure" class="footer-link">GitHub Project</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive JavaScript -->
+  <script src="app.js"></script>
+</body>
+</html>
